@@ -13,7 +13,7 @@ Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **FEH**,
 Este script está sin terminar aunque instale todas las
 herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN**y **PARROT**.<br>
 
-Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR **y **HACK-NERD-FONTS** (de momento).<br>
+Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **HACK-NERD-FONTS** (de momento).<br>
 
 Espero ir mejorándolo poco a poco e ir compartiendo el código para
 que el que quiera lo pueda estudiar, utilizar y mejorarlo si
