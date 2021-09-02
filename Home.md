@@ -58,7 +58,7 @@ dependencias correspondientes.
 ### Desinstalar:<br>
 **“sudo ./automatic-desktop-tools.sh -d”**
 
-**### IMPORTANTE !!!!!!!! (Echale un ojo)**
+**### IMPORTANTE !!!!!!!! (Echale un ojo)**<br>
 “””
 _1-_
 _INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_
