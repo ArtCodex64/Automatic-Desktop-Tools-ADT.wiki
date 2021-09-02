@@ -59,13 +59,10 @@ dependencias correspondientes.
 **“sudo ./automatic-desktop-tools.sh -d”**
 
 **### IMPORTANTE !!!!!!!! (Echale un ojo)**<br>
-“””
-_1-_
-_INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_<br>
-_2-_
-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE_
-_ENCUENTRA EL SCRIPT_
-“””
+
+_1-_INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_<br>
+_2-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE ENCUENTRA EL SCRIPT_
+
 
 ### Ejemplos: <br>
 **“sudo ./automatic-desktop-tools.sh -h”**<br>
