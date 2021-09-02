@@ -8,7 +8,7 @@
 **Descripción:**<br>
 Este script ha sido creado para la instalación de las siguiente
 herramientas de forma automática.<br>
-Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **FEH **,
+Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **FEH**,
 **FIREJAIL**, **HACK-NERD-FONTS** y **POWERLEVEL10K** (de momento).<br>
 Este script está sin terminar aunque instale todas las
 herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN **y **PARROT**.<br>
