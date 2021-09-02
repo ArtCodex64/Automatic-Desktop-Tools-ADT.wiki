@@ -52,7 +52,7 @@ correspondientes.<br>
 ### Instalar:<br>
 **“sudo ./automatic-desktop-tools.sh -i”**
 
--Para desinstalarlo procedemos a pasarle el parámetro -d y el
+Para desinstalarlo procedemos a pasarle el parámetro -d y el
 script desinstalará las herramientas una por una y sus
 dependencias correspondientes.
 ### Desinstalar:<br>
@@ -61,7 +61,7 @@ dependencias correspondientes.
 **### IMPORTANTE !!!!!!!! (Echale un ojo)**<br>
 “””
 _1-_
-_INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_
+_INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_<br>
 _2-_
 _IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE_
 _ENCUENTRA EL SCRIPT_
