@@ -11,7 +11,7 @@ herramientas de forma automática.<br>
 Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **FEH**,
 **FIREJAIL**, **HACK-NERD-FONTS** y **POWERLEVEL10K** (de momento).<br>
 Este script está sin terminar aunque instale todas las
-herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN**y **PARROT**.<br>
+herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN** y **PARROT**.<br>
 
 Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **HACK-NERD-FONTS** (de momento).<br>
 
