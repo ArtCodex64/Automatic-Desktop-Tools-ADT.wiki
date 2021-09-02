@@ -19,7 +19,7 @@ Espero ir mejorándolo poco a poco e ir compartiendo el código para
 que el que quiera lo pueda estudiar, utilizar y mejorarlo si
 quiere.<br>
 
-Este script solo ha sido probado en máquinas ubuntu, debian, parrot y arch-linux por lo que es posible que no funcione en máquinas que no sean las mencionadas anteriormente.<br>
+Este script solo ha sido probado en máquinas **ubuntu**, **debian**, **parrot **y **arch-linux** por lo que es posible que no funcione en máquinas que no sean las mencionadas anteriormente.<br>
 
 El idioma de la máquina tiene que estar en español, dado que
 utiliza la ruta de directorios Descargas y no Downloads (Se ira
