@@ -62,8 +62,6 @@ quiere.<br>
 
 Este script solo ha sido probado en máquinas **ubuntu**, **debian**, **parrot** y **arch-linux** por lo que es posible que no funcione en máquinas que no sean las mencionadas anteriormente.<br>
 <br>
-Ejemplo Escritorio **DEBIAN**:
-
 
 **Manual de uso del script:**
 
