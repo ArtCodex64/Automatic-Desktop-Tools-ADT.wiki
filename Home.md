@@ -18,6 +18,8 @@ Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **H
 
 ### Ejemplo escritorios Debian y Ubuntu
 _**Ubuntu**_
+
+![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
 En éste ejemplo podemos ver cómo quedaría nuestro ubuntu después de la instalación.<br>
 El fondo de escritorio se podría modificar y poner el que se quiera al gusto, habría que modificar el archivo:<br>
 ==> **/home/$(logname)/.config/bspwm/bspwmrc**
@@ -26,7 +28,8 @@ Habría que añadir la imagen que queramos colocar como fondo al directorio:<br>
 Una vez añadida la imagen modificamos la línea de código que pone:
 ==> feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg
 Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al directorio BGIMAGES.<br>
-![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
+
+![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
 **DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
 **DATO:** _$(logname) hace referencia al nombre del usuario, mediante el comando -logname obtenemos el nombre del usuario que inicio sesión._<br>
@@ -41,9 +44,9 @@ También podeis añadir comandos predefinidos a la shell zsh, todos los que quer
 Para ello habría que añadirlo al archivo /home/$(logname)/.zshrc
 _**Sintaxis:**_ alias nombre_comando="comando o comandos a ejecutar"
 **Ejemplo:** alias cat="/bin/bat"<br>
-![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
 ![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
+En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
 <br>
 _**Debian**_
 ![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
