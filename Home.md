@@ -5,6 +5,17 @@
 ### Author: Art-Codex-64<br>
 #### NOVICE PROGRAMMER
 
+### Ejemplo escritorios Debian y Ubuntu
+_**Ubuntu**_
+![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
+![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
+![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
+<br>
+_**Debian**_
+![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
+![Captura-shells-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells.png)
+![Captura-shells-comando-cat-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells-cat.png)
+
 **Descripción:**<br>
 Este script ha sido creado para la instalación de las siguiente
 herramientas de forma automática.<br>
