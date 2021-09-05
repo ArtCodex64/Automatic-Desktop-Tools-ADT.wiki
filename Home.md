@@ -20,6 +20,7 @@ Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **H
 _**Ubuntu**_
 
 ![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
+**DATO:** _$(logname) hace referencia al nombre del usuario, mediante el comando -logname obtenemos el nombre del usuario que inicio sesión._<br>
 En éste ejemplo podemos ver cómo quedaría nuestro ubuntu después de la instalación.<br>
 El fondo de escritorio se podría modificar y poner el que se quiera al gusto, habría que modificar el archivo:<br>
 ==> **/home/$(logname)/.config/bspwm/bspwmrc**
@@ -32,7 +33,6 @@ Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
 **DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
-**DATO:** _$(logname) hace referencia al nombre del usuario, mediante el comando -logname obtenemos el nombre del usuario que inicio sesión._<br>
 Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**
 Para abrir una nueva shell pulsamos las teclas **super + Return** o lo que sería las teclas **windows + enter**.<br>
 Para cerrar la shell pulsamos **super + w** o lo que sería **windows + w**.<br>
