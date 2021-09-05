@@ -23,17 +23,17 @@ _**Ubuntu**_
 **DATO:** _$(logname) hace referencia al nombre del usuario, mediante el comando -logname obtenemos el nombre del usuario que inicio sesión._<br>
 En éste ejemplo podemos ver cómo quedaría nuestro ubuntu después de la instalación.<br>
 El fondo de escritorio se podría modificar y poner el que se quiera al gusto, habría que modificar el archivo:<br>
-==> **/home/$(logname)/.config/bspwm/bspwmrc**
+==> **/home/$(logname)/.config/bspwm/bspwmrc**<br>
 Habría que añadir la imagen que queramos colocar como fondo al directorio:<br>
-==> **/home/$(logname)/BGIMAGES**
-Una vez añadida la imagen modificamos la línea de código que pone:
-==> feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg
+==> **/home/$(logname)/BGIMAGES**<br>
+Una vez añadida la imagen modificamos la línea de código que pone:<br>
+==> feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg<br>
 Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al directorio BGIMAGES.<br>
 
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
 **DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
-Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**
+Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br>
 Para abrir una nueva shell pulsamos las teclas **super + Return** o lo que sería las teclas **windows + enter**.<br>
 Para cerrar la shell pulsamos **super + w** o lo que sería **windows + w**.<br>
 Si una vez que tenemos una shell abierta quemos abrir otra shell en un posición en concreto de la pantalla bastaría con pulsar las teclas **ctrl + super + alt + culquiera de las flechas** del teclado.<br>
