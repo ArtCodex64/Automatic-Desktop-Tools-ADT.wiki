@@ -27,7 +27,7 @@ El fondo de escritorio se podría modificar y poner el que se quiera al gusto, h
 Habría que añadir la imagen que queramos colocar como fondo al directorio:<br>
 ==> **/home/$(logname)/BGIMAGES**<br>
 Una vez añadida la imagen modificamos la línea de código que pone:<br>
-==> feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg<br>
+==> **feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg**<br>
 Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al directorio BGIMAGES.<br>
 
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
