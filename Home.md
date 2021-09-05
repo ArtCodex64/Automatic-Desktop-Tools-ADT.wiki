@@ -5,16 +5,6 @@
 ### Author: Art-Codex-64<br>
 #### NOVICE PROGRAMMER
 
-### Ejemplo escritorios Debian y Ubuntu
-_**Ubuntu**_
-![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
-![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
-![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
-<br>
-_**Debian**_
-![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
-![Captura-shells-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells.png)
-![Captura-shells-comando-cat-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells-cat.png)
 
 **Descripción:**<br>
 Este script ha sido creado para la instalación de las siguiente
@@ -25,6 +15,17 @@ Este script está sin terminar aunque instale todas las
 herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN** y **PARROT**.<br>
 
 Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **HACK-NERD-FONTS** (de momento).<br>
+
+### Ejemplo escritorios Debian y Ubuntu
+_**Ubuntu**_
+![Captura-escritorio-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu.png)
+![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
+![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
+<br>
+_**Debian**_
+![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
+![Captura-shells-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells.png)
+![Captura-shells-comando-cat-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells-cat.png)
 
 Espero ir mejorándolo poco a poco e ir compartiendo el código para
 que el que quiera lo pueda estudiar, utilizar y mejorarlo si
