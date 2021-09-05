@@ -9,7 +9,7 @@
 Este script ha sido creado para la instalación de las siguiente
 herramientas de forma automática.<br>
 Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **PICOM**, **ROFI**, **FEH**,
-**FIREJAIL**, **HACK-NERD-FONTS**, **ZSH**, **POWERLEVEL10K**, **BAT** y "LSD".<br>
+**FIREJAIL**, **HACK-NERD-FONTS**, **ZSH**, **POWERLEVEL10K**, **BAT** y **LSD**.<br>
 Este script está sin terminar aunque instale todas las
 herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN** y **PARROT**.<br>
 
