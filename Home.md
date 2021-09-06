@@ -14,7 +14,7 @@ Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **PICOM**, **
 Este script está sin terminar aunque instale todas las
 herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN** y **PARROT**.<br>
 
-Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**y **HACK-NERD-FONTS** (de momento).<br>
+Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**, **PICOM**, **ROFI**, **FEH **y **HACK-NERD-FONTS** (de momento).<br>
 
 ### Ejemplo escritorios Debian y Ubuntu
 _**Ubuntu**_
@@ -92,7 +92,7 @@ correspondientes.<br>
 
 Para desinstalarlo procedemos a pasarle el parámetro -d y el
 script desinstalará las herramientas una por una y sus
-dependencias correspondientes.
+dependencias correspondientes.<br>
 ### Desinstalar:<br>
 **“sudo ./automatic-desktop-tools.sh -d”**
 
@@ -119,9 +119,9 @@ programa instalado no los borrará.<br>
 comando -zsh para utilizar la shell ZSH y darle los estilos que
 queramos de la PowerLevel10k. (En Ubuntu, Debian o Parrot)
 <br>
-Espero que os sea de utilidad este script.
+Espero que os sea de utilidad este script.<br><br>
 
--En **arhc-linux** únicamente de momento he instalado **BSPWM**, **SXHKD**, **POLYBAR **y **HACK-NERDFONTS**. _**(todo lo demás queda por desarrollar)**_.
+-En **arhc-linux** únicamente de momento he instalado **BSPWM**, **SXHKD**, **POLYBAR ** , **PICOM**, **ROFI**, **FEH **y **HACK-NERDFONTS**. _**(todo lo demás queda por desarrollar)**_.
 
 -En arch-linux todavía no he desarrollado la opción de desinstalar, por lo que si ejecutamos la herramienta en **arch-linux** con el parámetro -d nos mostrará un “Hola” por pantalla.
 
