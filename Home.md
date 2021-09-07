@@ -78,7 +78,7 @@ Ejecutar el script con parámetro -h: **“sudo ./automatic-**
 **desktop-tools.sh -h”**<br>
 
 Ejecutar el script con parámetro –help: **“sudo ./automatic-**
-**desktop-tools.sh –help”**<br>
+**desktop-tools.sh --help”**<br>
 
 -Para instalarlo procedemos a pasarle el parámetro -i y el script
 instalará las herramientas una por una con sus dependencias
