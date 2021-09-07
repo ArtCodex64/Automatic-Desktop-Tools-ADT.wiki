@@ -31,16 +31,16 @@ Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
 **DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
-Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br>
-Para abrir una nueva shell pulsamos las teclas **super + Return** o lo que sería las teclas **windows + enter**.<br>
-Para cerrar la shell pulsamos **super + w** o lo que sería **windows + w**.<br>
-Si una vez que tenemos una shell abierta quemos abrir otra shell en un posición en concreto de la pantalla bastaría con pulsar las teclas **ctrl + super + alt + culquiera de las flechas** del teclado.<br>
-Para agrandar la shell o hacerla más pequeña ya sea de altura o de anchura podemos utilizar las teclas **super + alt + cualquiera de las flechas**.<br>
-Para bloquear la pantalla con slimlock bastaría con pulsar las teclas **super + alt + x**<br>
-Para ver todos los atajos de teclado mirar el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br>
-También podeis añadir comandos predefinidos a la shell zsh, todos los que querais con la palabra **alias nombre_comando="comando a ejecutar"**.<br>
-Para ello habría que añadirlo al archivo /home/$(logname)/.zshrc
-_**Sintaxis:**_ alias nombre_comando="comando o comandos a ejecutar"
+1. Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br>
+1. Para abrir una nueva shell pulsamos las teclas **super + Return** o lo que sería las teclas **windows + enter**.<br>
+1. Para cerrar la shell pulsamos **super + w** o lo que sería **windows + w**.<br>
+1. Si una vez que tenemos una shell abierta quemos abrir otra shell en un posición en concreto de la pantalla bastaría con pulsar las teclas **ctrl + super + alt + culquiera de las flechas** del teclado.<br>
+1. Para agrandar la shell o hacerla más pequeña ya sea de altura o de anchura podemos utilizar las teclas **super + alt + cualquiera de las flechas**.<br>
+1. Para bloquear la pantalla con slimlock bastaría con pulsar las teclas **super + alt + x**<br><br>
+1. Para ver todos los atajos de teclado mirar el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br><br>
+1. También podeis añadir comandos predefinidos a la shell zsh, todos los que querais con la palabra **alias nombre_comando="comando a ejecutar"**.<br>
+1. Para ello habría que añadirlo al archivo /home/$(logname)/.zshrc<br>
+_**Sintaxis:**_ alias nombre_comando="comando o comandos a ejecutar"<br>
 **Ejemplo:** alias cat="/bin/bat"<br>
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
 ![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
