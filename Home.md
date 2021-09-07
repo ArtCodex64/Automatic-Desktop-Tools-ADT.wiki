@@ -21,16 +21,16 @@ _**Ubuntu**_
 **DATO:** _$(logname) hace referencia al nombre del usuario, mediante el comando -logname obtenemos el nombre del usuario que inicio sesión._<br>
 En éste ejemplo podemos ver cómo quedaría nuestro ubuntu después de la instalación.<br>
 El fondo de escritorio se podría modificar y poner el que se quiera al gusto, habría que modificar el archivo:<br>
-==> **/home/$(logname)/.config/bspwm/bspwmrc**<br>
+* ==> **/home/$(logname)/.config/bspwm/bspwmrc**<br>
 Habría que añadir la imagen que queramos colocar como fondo al directorio:<br>
-==> **/home/$(logname)/BGIMAGES**<br>
+* ==> **/home/$(logname)/BGIMAGES**<br>
 Una vez añadida la imagen modificamos la línea de código que pone:<br>
-==> **feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg**<br>
+* ==> **feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg**<br>
 Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al directorio BGIMAGES.<br>
 
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
-**DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
+* **DATO:**_ La tecla super hacer referencia a la tecla windows del teclado._<br>
 Estos son algunos de los atajos de teclado que están definidos en el archivo **/home/$(logname)/.config/AUTOMATICOESC/sxhkd/sxhkdrc**<br>
 1. Para abrir una nueva shell pulsamos las teclas **super + Return** o lo que sería las teclas **windows + enter**.<br>
 1. Para cerrar la shell pulsamos **super + w** o lo que sería **windows + w**.<br>
@@ -46,8 +46,8 @@ En esta captura podemos ver el resultado de el comado cat, éste comando ejecuta
 ![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
 <br>
-_**Debian**_
 
+_**Debian**_
 ![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
 
 Ejemplo de escritorio en **Debian**<br>
@@ -74,17 +74,14 @@ ejecución, para ello utilizamos el comando: **“chmod +x automatic-**
 **desktop-tools.sh”**<br>
 
 -_Importante ejecutar el script como sudo:_
-Ejemplo: **“sudo ./automatic-desktop-tools-sh <parámetro>”**<br>
+* Ejemplo: **“sudo ./automatic-desktop-tools-sh <parámetro>”**<br>
 
 -Si queremos ver la ayuda tenemos 3 opciones:
-Ejecutar el script sin parámetro, es decir: **“sudo**
-**./automatic-desktop-tools.sh”**<br>
+* Ejecutar el script sin parámetro, es decir: **“sudo ./automatic-desktop-tools.sh”**<br>
 
-Ejecutar el script con parámetro -h: **“sudo ./automatic-**
-**desktop-tools.sh -h”**<br>
+* Ejecutar el script con parámetro -h: **“sudo ./automatic-desktop-tools.sh -h”**<br>
 
-Ejecutar el script con parámetro –help: **“sudo ./automatic-**
-**desktop-tools.sh --help”**<br>
+* Ejecutar el script con parámetro –help: **“sudo ./automatic-desktop-tools.sh --help”**<br>
 
 -Para instalarlo procedemos a pasarle el parámetro -i y el script
 instalará las herramientas una por una con sus dependencias
@@ -92,12 +89,12 @@ correspondientes.<br>
 
 
 ### Instalar:<br>
-**“sudo ./automatic-desktop-tools.sh -i”**<br>
+* **“sudo ./automatic-desktop-tools.sh -i”**<br>
 Para desinstalarlo procedemos a pasarle el parámetro -d y el
 script desinstalará las herramientas una por una y sus
 dependencias correspondientes.<br>
 ### Desinstalar:<br>
-**“sudo ./automatic-desktop-tools.sh -d”**
+* **“sudo ./automatic-desktop-tools.sh -d”**
 
 **### IMPORTANTE !!!!!!!! (Echale un ojo)**<br>
 
@@ -106,9 +103,9 @@ _2-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE ENCUENTRA EL SCRI
 
 
 ### Ejemplos: <br>
-**“sudo ./automatic-desktop-tools.sh -h”**<br>
-**“sudo./automatic-desktop-tools.sh -i ”**<br>
-**“sudo ./automatic-desktop-tools.sh -d”**<br>
+* **“sudo ./automatic-desktop-tools.sh -h”**<br>
+* **“sudo./automatic-desktop-tools.sh -i ”**<br>
+* **“sudo ./automatic-desktop-tools.sh -d”**<br>
 
 ### **APORTACIONES:**<br>
 -Crea un archivo en la ruta
