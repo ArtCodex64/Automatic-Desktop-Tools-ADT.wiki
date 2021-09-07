@@ -117,9 +117,6 @@ guardar los programas o dependencias que estaban instaladas antes
 de ejecutar la instalación por lo que a la hora de desinstalar los
 programas en caso de haber tenido alguna que otra dependencia o
 programa instalado no los borrará.<br>
-»»Una vez realizada la instalación ejecutar en la Shell bash el
-comando -zsh para utilizar la shell ZSH y darle los estilos que
-queramos de la PowerLevel10k. (En Ubuntu, Debian o Parrot)
 <br>
 Espero que os sea de utilidad este script.<br><br>
 
