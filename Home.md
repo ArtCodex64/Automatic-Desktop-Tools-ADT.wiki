@@ -27,6 +27,7 @@ Habría que añadir la imagen que queramos colocar como fondo al directorio:<br>
 Una vez añadida la imagen modificamos la línea de código que pone:<br>
 * ==> **feh --bg-fill /home/$(logname)/BGIMAGES/fondo-ubuntu.jpg**<br>
 Cambiaríamos **fondo-ubuntu.jpg** por el nombre del archivo que hemos subido al directorio BGIMAGES.<br>
+
 ![Captura-shells-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells.png)
 
 En ésta imagen se ve cómo quedaría la **shell zsh** con **bspwm**.<br>
@@ -43,6 +44,7 @@ Estos son algunos de los atajos de teclado que están definidos en el archivo **
 * _**Sintaxis:**_ alias nombre_comando="comando o comandos a ejecutar"<br>
 * **Ejemplo:** alias cat="/bin/bat"<br>
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
+
 ![Captura-shells-comando-cat-ubuntu](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-ubuntu-shells-cat.png)
 
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
