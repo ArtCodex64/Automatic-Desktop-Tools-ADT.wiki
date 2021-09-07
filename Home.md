@@ -47,11 +47,17 @@ En esta captura podemos ver el resultado de el comado cat, éste comando ejecuta
 En esta captura podemos ver el resultado de el comado cat, éste comando ejecutará bat para que salga los resultado más vistosos por consola.<br>
 <br>
 _**Debian**_
+
 ![Captura-escritorio-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian.png)
+
 Ejemplo de escritorio en **Debian**<br>
+
 ![Captura-shells-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells.png)
+
 Ejemplo shells de **Debian**<br>
+
 ![Captura-shells-comando-cat-debian](https://github.com/ArtCodex64/Automatic-Desktop-Tools-ADT/blob/main/assets/Captura-debian-shells-cat.png)
+
 Ejemplo ejecución del comando **cat** en **Debian**.<br>
 
 Espero ir mejorándolo poco a poco e ir compartiendo el código para
