@@ -10,11 +10,9 @@
 Este script ha sido creado para la instalación de las siguiente
 herramientas de forma automática.<br>
 Entre estas herramientas están **BSPWM**, **SXHKD**, **POLYBAR**, **PICOM**, **ROFI**, **FEH**,
-**FIREJAIL**, **HACK-NERD-FONTS**, **ZSH**, **POWERLEVEL10K**, **BAT** y **LSD**.<br>
+**FIREJAIL**, **HACK-NERD-FONTS**, **ZSH**, **POWERLEVEL10K**, **PYWAL**, **BAT** y **LSD**.<br>
 Este script está sin terminar aunque instale todas las
-herramientas mencionadas anteriormente en la versión de **UBUNTU**, **DEBIAN** y **PARROT**.<br>
-
-Para **ArchLinux** únicamente instalará **BWPWM**, **SXHKD**, **POLYBAR**, **PICOM**, **ROFI**, **FEH **y **HACK-NERD-FONTS** (de momento).<br>
+herramientas mencionadas anteriormente en la versión de **ARCH LINUX**, **UBUNTU**, **DEBIAN** y **PARROT**.<br>
 
 ### Ejemplo escritorios Debian y Ubuntu
 _**Ubuntu**_
@@ -88,8 +86,7 @@ correspondientes.<br>
 
 
 ### Instalar:<br>
-**“sudo ./automatic-desktop-tools.sh -i”**
-
+**“sudo ./automatic-desktop-tools.sh -i”**<br>
 Para desinstalarlo procedemos a pasarle el parámetro -d y el
 script desinstalará las herramientas una por una y sus
 dependencias correspondientes.<br>
@@ -99,7 +96,7 @@ dependencias correspondientes.<br>
 **### IMPORTANTE !!!!!!!! (Echale un ojo)**<br>
 
 _1-_INICIAR SESION DESDE OTRA CUENTA QUE NO SEA ROOT PARA QUE DE ESTA FORMA SE INSTALE EN /HOME/USER y no en ROOT_<br>
-_2-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE ENCUENTRA EL SCRIPT_
+_2-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE ENCUENTRA EL SCRIPT_<br>
 
 
 ### Ejemplos: <br>
@@ -108,7 +105,6 @@ _2-_IMPORTANTE EJECUTARLO DESDE DENTRO DEL DIRECTORIO DONDE SE ENCUENTRA EL SCRI
 **“sudo ./automatic-desktop-tools.sh -d”**<br>
 
 ### **APORTACIONES:**<br>
-
 -Crea un archivo en la ruta
 /home/$(logname)/AUTOMATICOESC/recovery/installedPrograms.txt para
 guardar los programas o dependencias que estaban instaladas antes
@@ -120,8 +116,6 @@ comando -zsh para utilizar la shell ZSH y darle los estilos que
 queramos de la PowerLevel10k. (En Ubuntu, Debian o Parrot)
 <br>
 Espero que os sea de utilidad este script.<br><br>
-
--En **arhc-linux** únicamente de momento he instalado **BSPWM**, **SXHKD**, **POLYBAR ** , **PICOM**, **ROFI**, **FEH **y **HACK-NERDFONTS**. _**(todo lo demás queda por desarrollar)**_.
 
 -En arch-linux todavía no he desarrollado la opción de desinstalar, por lo que si ejecutamos la herramienta en **arch-linux** con el parámetro -d nos mostrará un “Hola” por pantalla.
 
